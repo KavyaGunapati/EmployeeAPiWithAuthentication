@@ -1,0 +1,403 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B7646A-E750-4FE0-95CB-0926CD3BE250}|..\\EmployeeManagerAPI.Managers\\EmployeeManagerAPI.Managers.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.managers\\employeemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F5FF5E-2E13-4B40-9D8A-204AD1FC2978}|..\\EmployeeManagerAPI.Models\\EmployeeManagerAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.models\\dtos\\employeeregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi\\profiles\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|solutionrelative:profiles\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|solutionrelative:services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB246885-9A39-41F5-99D6-4854555C27D7}|..\\EmployeeManagerAPI.DataAccess\\EmployeeManagerAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.dataaccess\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB246885-9A39-41F5-99D6-4854555C27D7}|..\\EmployeeManagerAPI.DataAccess\\EmployeeManagerAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.dataaccess\\context\\employeeappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F5FF5E-2E13-4B40-9D8A-204AD1FC2978}|..\\EmployeeManagerAPI.Models\\EmployeeManagerAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.models\\dtos\\employeepatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86FD54D1-70CA-4B99-8D75-AFF4E97F35AB}|EmployeeManagerAPI.csproj|solutionrelative:controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34B04E6-739E-4985-B31C-05A2B2DE079A}|..\\EmployeeManagerAPI.Interfaces\\EmployeeManagerAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.interfaces\\iservices\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C7214F-BD5E-4AA9-B325-33112F71306A}|..\\EmployeeManagerAPI.Services\\EmployeeManagerAPI.Services.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C7214F-BD5E-4AA9-B325-33112F71306A}|..\\EmployeeManagerAPI.Services\\EmployeeManagerAPI.Services.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34B04E6-739E-4985-B31C-05A2B2DE079A}|..\\EmployeeManagerAPI.Interfaces\\EmployeeManagerAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.interfaces\\iservices\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34B04E6-739E-4985-B31C-05A2B2DE079A}|..\\EmployeeManagerAPI.Interfaces\\EmployeeManagerAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.interfaces\\imanager\\iemployeemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2B7646A-E750-4FE0-95CB-0926CD3BE250}|..\\EmployeeManagerAPI.Managers\\EmployeeManagerAPI.Managers.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.managers\\departmentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A34B04E6-739E-4985-B31C-05A2B2DE079A}|..\\EmployeeManagerAPI.Interfaces\\EmployeeManagerAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.interfaces\\imanager\\idepartmentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F5FF5E-2E13-4B40-9D8A-204AD1FC2978}|..\\EmployeeManagerAPI.Models\\EmployeeManagerAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.models\\dtos\\departmentcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F5FF5E-2E13-4B40-9D8A-204AD1FC2978}|..\\EmployeeManagerAPI.Models\\EmployeeManagerAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.models\\dtos\\employeeupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93F5FF5E-2E13-4B40-9D8A-204AD1FC2978}|..\\EmployeeManagerAPI.Models\\EmployeeManagerAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.models\\dtos\\employeefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB246885-9A39-41F5-99D6-4854555C27D7}|..\\EmployeeManagerAPI.DataAccess\\EmployeeManagerAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.dataaccess\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB246885-9A39-41F5-99D6-4854555C27D7}|..\\EmployeeManagerAPI.DataAccess\\EmployeeManagerAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\webapiassignment1\\employeemanagerapi.dataaccess\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeRegister.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\EmployeeRegister.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Models\\DTOs\\EmployeeRegister.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\EmployeeRegister.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Models\\DTOs\\EmployeeRegister.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T11:27:47.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeePatch.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\EmployeePatch.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Models\\DTOs\\EmployeePatch.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\EmployeePatch.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Models\\DTOs\\EmployeePatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T08:30:38.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:47:05.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:44:46.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA1wG0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:44:36.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Services\\TokenService.cs",
+              "RelativeToolTip": "Services\\TokenService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA6wBsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:27:20.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.DataAccess\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.DataAccess\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.DataAccess\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.DataAccess\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:10:00.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAMwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:07:36.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\appsettings.json*",
+              "RelativeToolTip": "appsettings.json*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T06:06:36.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Services\\EmployeeService.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:06:03.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Interfaces\\IServices\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Interfaces\\IServices\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Interfaces\\IServices\\IEmployeeService.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Interfaces\\IServices\\IEmployeeService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:05:40.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Interfaces\\IServices\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Interfaces\\IServices\\IDepartmentService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Interfaces\\IServices\\IDepartmentService.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Interfaces\\IServices\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:05:30.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Services\\DepartmentService.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T06:05:15.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Managers\\EmployeeManager.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Managers\\EmployeeManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Managers\\EmployeeManager.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Managers\\EmployeeManager.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAIwLEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T05:14:19.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IEmployeeManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Interfaces\\IManager\\IEmployeeManager.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Interfaces\\IManager\\IEmployeeManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Interfaces\\IManager\\IEmployeeManager.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Interfaces\\IManager\\IEmployeeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:59:23.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IDepartmentManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Interfaces\\IManager\\IDepartmentManager.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Interfaces\\IManager\\IDepartmentManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Interfaces\\IManager\\IDepartmentManager.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Interfaces\\IManager\\IDepartmentManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:58:34.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Managers\\DepartmentManager.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Managers\\DepartmentManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Managers\\DepartmentManager.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Managers\\DepartmentManager.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAQwGcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:57:12.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MappingProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Profiles\\MappingProfiles.cs",
+              "RelativeDocumentMoniker": "Profiles\\MappingProfiles.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI\\Profiles\\MappingProfiles.cs",
+              "RelativeToolTip": "Profiles\\MappingProfiles.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:36:08.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmployeeUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\EmployeeUpdate.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Models\\DTOs\\EmployeeUpdate.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\EmployeeUpdate.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Models\\DTOs\\EmployeeUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:33:24.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmployeeFilter.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\EmployeeFilter.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Models\\DTOs\\EmployeeFilter.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\EmployeeFilter.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Models\\DTOs\\EmployeeFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:32:56.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DepartmentCreate.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\DepartmentCreate.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.Models\\DTOs\\DepartmentCreate.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.Models\\DTOs\\DepartmentCreate.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.Models\\DTOs\\DepartmentCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:29:50.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.DataAccess\\Context\\EmployeeAppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.DataAccess\\Context\\EmployeeAppDbContext.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.DataAccess\\Context\\EmployeeAppDbContext.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.DataAccess\\Context\\EmployeeAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:16:00.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.DataAccess\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.DataAccess\\Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.DataAccess\\Entities\\Employee.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.DataAccess\\Entities\\Employee.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwCMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:10:54.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.DataAccess\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeManagerAPI.DataAccess\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\WebAPIAssignment1\\EmployeeManagerAPI.DataAccess\\Entities\\Department.cs",
+              "RelativeToolTip": "..\\EmployeeManagerAPI.DataAccess\\Entities\\Department.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T04:10:46.907Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

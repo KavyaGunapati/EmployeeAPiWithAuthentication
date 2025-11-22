@@ -1,0 +1,17 @@
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\bin\Debug\net8.0\EmployeeManagerAPI.Interfaces.deps.json
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\bin\Debug\net8.0\EmployeeManagerAPI.Interfaces.runtimeconfig.json
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\bin\Debug\net8.0\EmployeeManagerAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\bin\Debug\net8.0\EmployeeManagerAPI.Interfaces.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\bin\Debug\net8.0\EmployeeManagerAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\bin\Debug\net8.0\EmployeeManagerAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\EmployeeManagerAPI.Interfaces.csproj.AssemblyReference.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\EmployeeManagerAPI.Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\EmployeeManagerAPI.Interfaces.AssemblyInfoInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\EmployeeManagerAPI.Interfaces.AssemblyInfo.cs
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\EmployeeManagerAPI.Interfaces.csproj.CoreCompileInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\Employee.FD74E2F3.Up2Date
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\EmployeeManagerAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\refint\EmployeeManagerAPI.Interfaces.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\EmployeeManagerAPI.Interfaces.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\EmployeeManagerAPI.Interfaces.genruntimeconfig.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Interfaces\obj\Debug\net8.0\ref\EmployeeManagerAPI.Interfaces.dll

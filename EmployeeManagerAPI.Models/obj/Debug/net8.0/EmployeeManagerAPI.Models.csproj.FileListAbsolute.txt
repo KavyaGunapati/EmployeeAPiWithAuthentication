@@ -1,0 +1,14 @@
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\bin\Debug\net8.0\EmployeeManagerAPI.Models.deps.json
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\bin\Debug\net8.0\EmployeeManagerAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\bin\Debug\net8.0\EmployeeManagerAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\EmployeeManagerAPI.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\EmployeeManagerAPI.Models.AssemblyInfoInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\EmployeeManagerAPI.Models.AssemblyInfo.cs
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\EmployeeManagerAPI.Models.csproj.CoreCompileInputs.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\EmployeeManagerAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\refint\EmployeeManagerAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\EmployeeManagerAPI.Models.pdb
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\ref\EmployeeManagerAPI.Models.dll
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\bin\Debug\net8.0\EmployeeManagerAPI.Models.runtimeconfig.json
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\EmployeeManagerAPI.Models.csproj.AssemblyReference.cache
+C:\Users\GunapatiKavya\Desktop\DotNet\WebAPIAssignment1\EmployeeManagerAPI.Models\obj\Debug\net8.0\EmployeeManagerAPI.Models.genruntimeconfig.cache
